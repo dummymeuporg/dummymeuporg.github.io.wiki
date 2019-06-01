@@ -6,3 +6,11 @@ Among the different projects within DummyMeuporg, the Boost components used are:
 * filesystem: useful helpers for filesystem manipulation (**NOTE:** shall be replace by the standard [filesystem](https://en.cppreference.com/w/cpp/header/filesystem) library).
 
 This page explains how to install **Boost** on a Windows desktop in order to compile the different projects.
+
+1. Download Boost 1.69.0
+2. Extract the folder to `C:\` (for instance)
+3. Open a command line prompt then:
+  a. Run `bootstrap.bat`
+  b. Run `b2 toolset=msvc-14.1 address-model=64 --buld-type=complete stage`
+
+The latest operation will compile boost. This might take some time, so feel free to pour yourself some coffee or watch the pane which is bu
