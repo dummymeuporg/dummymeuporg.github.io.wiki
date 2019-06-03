@@ -12,7 +12,7 @@ This page explains how to install **Boost** on a Windows desktop in order to com
 3. Open a command line prompt then:
   * Run `bootstrap.bat`
   * Run : 
-    * `b2 --build-dir=build/x86 address-model=32 threading=multi --build-type=complete --stagedir=./stage/x86 --toolset=msvc-14.2 -j 12`
-    * `b2 --build-dir=build/x64 address-model=64 threading=multi --build-type=complete --stagedir=./stage/x64 --toolset=msvc-14.2 -j 12`
+    * `b2 --build-dir=build/x86 address-model=32 threading=multi --build-type=complete --stagedir=./stage/x86 --toolset=msvc-14.1 -j 12`
+    * `b2 --build-dir=build/x64 address-model=64 threading=multi --build-type=complete --stagedir=./stage/x64 --toolset=msvc-14.1 -j 12`
 
 The latest operations will compile boost for Intel x86 and x64 architectures. This might take some time, so feel free to pour yourself some coffee or watch the pane which is bu
