@@ -10,9 +10,8 @@ This page explains how to install **Boost** on a Windows desktop in order to com
 1. Download Boost 1.69.0
 2. Extract the folder to `C:\` (for instance)
 3. Open a command line prompt then:
-
-  a. Run `bootstrap.bat`
-  b. Run : 
+  * Run `bootstrap.bat`
+  * Run : 
     * `b2 --build-dir=build/x86 address-model=32 threading=multi --build-type=complete --stagedir=./stage/x86 --toolset=msvc-14.2 -j 12`
     * `b2 --build-dir=build/x64 address-model=64 threading=multi --build-type=complete --stagedir=./stage/x64 --toolset=msvc-14.2 -j 12`
 
