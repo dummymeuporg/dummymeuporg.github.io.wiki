@@ -16,3 +16,9 @@ This page explains how to install **Boost** on a Windows desktop in order to com
     * `b2 address-model=64 --toolset=msvc-14.11 --build-dir=build/x64` for 64-bit mode
 
 The latest operations will compile boost for Intel x86 and x64 architectures. This might take some time, so feel free to pour yourself some coffee or watch the pane which is bu
+
+O.K., actually the solution is way simpler:
+
+https://sourceforge.net/projects/boost/files/boost-binaries/1.69.0/boost_1_69_0-msvc-14.1-64.exe/download
+
+https://sourceforge.net/projects/boost/files/boost-binaries/1.69.0/boost_1_69_0-msvc-14.1-32.exe/download
