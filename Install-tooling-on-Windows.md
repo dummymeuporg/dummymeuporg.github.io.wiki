@@ -17,3 +17,7 @@ Get cmake: https://cmake.org/download/
 Get boost: https://sourceforge.net/projects/boost/files/boost-binaries/
 
  * [Install boost on Windows](Install-boost-on-Windows)
+
+## Lua
+
+Get [Lua5.3.x for Windows compiled with MSVC 14.1](https://sourceforge.net/projects/luabinaries/files/5.3.5/Windows%20Libraries/Static/lua-5.3.5_Win64_vc14_lib.zip/download). Extract it into some well known location (e.g. `C:\lua53`) and let CMake know where it is located.
